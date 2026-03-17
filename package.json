@@ -1,0 +1,20 @@
+{
+  "name": "ai-wallet-copilot",
+  "version": "1.0.0",
+  "description": "AI Wallet Copilot - Monitor Ethereum wallets and get plain-English transaction explanations using Alchemy + OpenAI",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "openai": "^4.77.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.3"
+  }
+}
